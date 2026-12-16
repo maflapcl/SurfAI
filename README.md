@@ -1,4 +1,3 @@
-
 # SurfAI 🌊
 
 **Plataforma inteligente para surfistas.**
@@ -27,22 +26,42 @@ Desenvolver uma plataforma digital integrada, com versões mobile e web, que uti
 
 ## Plataformas
 
-- Aplicação web, acessível por navegadores.
-- Aplicação mobile, inicialmente com foco em Android, considerando também iOS.
+- **Web:** primeira etapa de desenvolvimento, acessível por navegadores.
+- **Mobile:** desenvolvimento posterior utilizando React Native e Expo, inicialmente com foco em Android, considerando também iOS.
 
 As plataformas terão funcionalidades principais equivalentes, com interfaces adaptadas aos dispositivos.
 
 ## Tecnologias
 
-As tecnologias, linguagens, frameworks, banco de dados e serviços de integração serão definidos durante o planejamento técnico do projeto.
+| Camada | Tecnologia |
+|---|---|
+| Frontend Web | React, Next.js e TypeScript |
+| Aplicativo Mobile | React Native e Expo |
+| Backend | Python e FastAPI |
+| Banco de Dados | PostgreSQL |
+| Inteligência Artificial | Módulo integrado inicialmente ao backend |
+
+**Infraestrutura do banco:** Supabase em avaliação como plataforma gerenciada para PostgreSQL.
+
+## Organização do projeto
+
+O projeto está organizado em módulos:
+
+- `frontend/` — interfaces web e mobile.
+- `backend/` — API, regras de negócio e comunicação entre os módulos.
+- `ai/` — desenvolvimento do agente de inteligência artificial.
+- `database/` — modelagem, estrutura e scripts do banco de dados.
+- `docs/` — documentação técnica e decisões do projeto.
 
 ## Organização do desenvolvimento
 
-O desenvolvimento será realizado de forma colaborativa, com controle de versão pelo GitHub e documentação complementar no Google Drive.
+O desenvolvimento será realizado de forma colaborativa, utilizando Git e GitHub para controle de versão, gerenciamento de tarefas e revisão de código.
+
+A documentação acadêmica e os materiais complementares serão organizados no Google Drive.
 
 ## Situação do projeto
 
-Em fase inicial de planejamento, definição técnica e preparação para desenvolvimento.
+Em fase inicial de preparação do ambiente de desenvolvimento, organização da arquitetura e implementação das estruturas iniciais dos módulos.
 
 ---
 
